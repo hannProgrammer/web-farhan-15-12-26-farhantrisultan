@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🥶Portofolio</title>
+</head>
+<body>
+    <style>
+        .proyek {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 60px 24px;
+}
+
+.proyek h2 {
+  font-size: 36px;
+  margin-bottom: 32px;
+}
+
+.proyek-list {
+  display: flex;
+  flex-wrap: wrap;          /* turun ke bawah kalau layar sempit */
+  gap: 24px;
+}
+
+.proyek-kartu {
+  flex: 1 1 300px;          /* tiap kartu minimal 300px, sisanya dibagi rata */
+  background: #fff;
+  border: 1px solid #dce2ea;
+  border-radius: 14px;
+  overflow: hidden;
+  text-decoration: none;
+  color: #111;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.proyek-kartu:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.12);
+}
+
+.proyek-kartu img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;        /* gambar memenuhi kotak tanpa gepeng */
+  display: block;
+}
+
+.proyek-isi {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.proyek-isi h3 { font-size: 20px; }
+.proyek-isi p  { color: #3b4658; line-height: 1.6; font-size: 15px; }
+.tech          { font-size: 13px; color: #2f5bff; font-weight: bold; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+.navbar {
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;   /* logo di kiri, menu di kanan */
+  padding: 30px 46px;
+  font-family: Arial, sans-serif;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: bold;
+  color: #111;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 60px;                        /* jarak antara Home dan Portofolio */
+  padding: 16px 54px;
+  background: #fff;
+  border-radius: 20px;              /* sudut membulat */
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);   /* bayangan di bawah kotak */
+}
+
+.menu a {
+  text-decoration: none;
+  color: #111;
+  font-size: 26px;
+  font-weight: bold;
+  transition: color 0.2s;
+}
+
+.menu a:hover {
+  color: #2e2a85;                   /* warna saat disentuh kursor */
+}
+.menu a {
+  position: relative;
+  padding-bottom: 4px;
+}
+
+.menu a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;                 /* awalnya tidak terlihat */
+  height: 3px;
+  background: #2e2a85;
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+
+.menu a:hover::after {
+  width: 100%;              /* memanjang sampai ujung */
+}
+    </style>
+
+</body>
+ <nav class="navbar">
+  <div class="logo">Portofolio</div>
+  <ul class="menu">
+    <li><a href="tampilan.html">Home</a></li>
+    <li><a href="Anggota.html">Portofolio</a></li>
+  </ul>
+</nav>
+
+</html><section class="proyek" id="proyek">
+  <h2>Portofolio</h2>
+
+  <div class="proyek-list">
+
+    <a class="proyek-kartu" href="https://link-demo-proyek-1.com">
+      <img src="../Gambar/Screenshot 2026-11-29 204651.png" alt="Screenshot Proyek 1">
+      <div class="proyek-isi">
+        <h3>Timer</h3>
+        <p>Membuat Jam di web dengan fitur yang sama seperti apk jam pada hp, membuat pengguna bisa menggunakan fitu yang sama tanpa harus mengunduh apk dan bisa menghemat storage</p>
+        <span class="tech">HTML · CSS · JavaScript</span>
+      </div>
+    </a>
+
+    <a class="proyek-kartu" href="https://link-demo-proyek-2.com">
+      <img src="../Gambar/Screenshot 2026-11-29 205628.png" alt="Screenshot Proyek 2">
+      <div class="proyek-isi">
+        <h3>Login page</h3>
+        <p>Login page pada apk/web sederhana yang di buat di apk figma insyaallah kalau saya sudah jago ngoding saya akan membuatnya sendiri</p>
+        <span class="tech">HTML · CSS</span>
+      </div>
+    </a>
+
+    <a class="proyek-kartu" href="https://link-demo-proyek-3.com">
+      <img src="../Gambar/Screenshot 2026-11-29 210351.png" alt="Screenshot Proyek 3">
+      <div class="proyek-isi">
+        <h3>Web Portofolio</h3>
+        <p>Web Portofolio yang saya buat untuk memberitahu informasi tentang saya yang di dalam nya ada skill yang saya kuasai dan cita-cita saya, dan ada hasil belajar saya di web tersebut </p>
+        <span class="tech">HTML · CSS · JavaScript</span>
+      </div>
+    </a>
+<script src="/js/web.js"></script>
+  </div>
+</section>

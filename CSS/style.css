@@ -1,0 +1,166 @@
+/* ===== UMUM ===== */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* ===== NAVBAR ===== */
+nav {
+  background-color: #ffffff;                  /* background putih */
+  padding: 30px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);  /* bayangan tipis di bawah navbar */
+}
+
+.Logo {
+  color: #111;                                /* teks logo gelap */
+  font-weight: bold;
+  font-size: 30px;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  line-height: 1.2;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+}
+
+nav li {
+  margin: 0 15px;
+}
+
+nav li:last-child {
+  margin-right: 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: #111;                                /* teks menu gelap */
+  font-weight: bold;
+  font-family: Arial, sans-serif;
+  font-size: 24px;
+  line-height: 1.2;
+}
+
+nav a:hover {
+  color: #007bff;                             /* hover biru, karena kuning tidak terbaca di putih */
+}
+
+/* ===== HERO (gambar di belakang teks) ===== */
+.hero {
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 60px 20px;
+  color: #fff;
+
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+    url("../Gambar/farhan.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero h1 {
+  font-size: 52px;
+  line-height: 1.2;
+  max-width: 800px;
+  margin: 0 0 16px;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.hero p {
+  font-size: 20px;
+  line-height: 1.5;
+  max-width: 600px;
+  margin: 0 0 32px;
+}
+
+.btn {
+  display: inline-block;
+  background: black;
+  color: #fff;
+  padding: 14px 32px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.btn:hover {
+  background: #0056b3;
+  transform: translateY(-2px);
+}
+
+/* ===== RESPONSIVE (HP) ===== */
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+    gap: 8px;
+    padding: 10px 20px;
+  }
+
+  .logo {
+    font-size: 24px;
+  }
+
+  nav a {
+    font-size: 18px;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+}
+.page{
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 24px;
+  padding: 12px 32px;
+  background: #fff;
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+}
+.skill-list{
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+.menu a {
+  position: relative;
+  padding-bottom: 4px;
+}
+
+.menu a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;                 /* awalnya tidak terlihat */
+  height: 3px;
+  background: #2e2a85;
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+
+.menu a:hover::after {
+  width: 100%;              /* memanjang sampai ujung */
+}

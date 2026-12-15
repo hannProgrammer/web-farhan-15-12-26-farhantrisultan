@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>👽Tentang saya</title>
+    <style>
+body{
+    background: #faf9f6	;
+    
+}
+.kontak{
+    justify-content: center;
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap:30px;
+  padding: 20px 40px;
+  background: #312e81;
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 30px;
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.4);
+  text-decoration: none;
+  transition: color 0.3s;
+}
+.kontak a {
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.kontak a:hover {
+  color: #c084fc;
+}
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .anggota {
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .anggota img {
+             height: 70vh;
+      max-height: 520px;
+      width: auto;
+      border-radius: 12px;
+      display: block;
+       height: 50vh;        /* makin kecil angkanya, makin kecil fotonya */
+  max-height: 400px;
+  width: auto;         /* lebar menyesuaikan otomatis, jadi tidak gepeng */
+  border-radius: 12px;
+  display: block;
+        }
+        ul.skill-list {
+      list-style: none;   /* hilangkan bullet bawaan */
+      padding: 0;
+    }
+    ul.skill-list li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+      font-size: 18px;
+    }
+    .fa-html5 { color: #e34f26; }
+    .fa-css3-alt { color: #1572b6; }
+    .fa-js { color: #f7df1e; 
+    }
+     .info { 
+        display: flex; flex-direction: column; gap: 24px;
+        font-size: 15px;
+        margin: 14px;
+        line-height: 1.7;
+     }
+
+    .info p { font-size: 18px; line-height: 1.6; }
+
+    h3 { font-size: 20px; margin-bottom: 10px; }
+
+    ul { list-style: none; display: flex; gap: 20px; flex-wrap: wrap; }
+    ul li { display: flex; align-items: center; gap: 8px; font-size: 18px; }
+    .fa-html5 { color: #e34f26; }
+    .fa-css3-alt { color: #1572b6; }
+    .fa-js { color: #f7df1e; }
+
+    .kontak { display: flex; gap: 12px; flex-wrap: wrap; }
+    .kontak a {
+      background: #2e2a85;
+      color: #fff;
+      text-decoration: none;
+      padding: 10px 20px;
+      border-radius: 999px;
+    }
+    .kontak a:hover { background: #4a45c4; }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+.navbar {
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;   /* logo di kiri, menu di kanan */
+  padding: 30px 46px;
+  font-family: Arial, sans-serif;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: bold;
+  color: #111;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 60px;                        /* jarak antara Home dan Portofolio */
+  padding: 16px 54px;
+  background: #fff;
+  border-radius: 20px;              /* sudut membulat */
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);   /* bayangan di bawah kotak */
+}
+
+.menu a {
+  text-decoration: none;
+  color: #111;
+  font-size: 26px;
+  font-weight: bold;
+  transition: color 0.2s;
+}
+
+.menu a:hover {
+  color: #2e2a85;                   /* warna saat disentuh kursor */
+}
+.menu a {
+  position: relative;
+  padding-bottom: 4px;
+}
+
+.menu a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;                 /* awalnya tidak terlihat */
+  height: 3px;
+  background: #2e2a85;
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+
+.menu a:hover::after {
+  width: 100%;              /* memanjang sampai ujung */
+}  
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+  <div class="logo">Portofolio</div>
+  <ul class="menu">
+    <li><a href="tampilan.html">Home</a></li>
+    <li><a href="Hasil.html">Portofolio</a></li>
+  </ul>
+</nav>
+
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <div class="anggota">
+        <h2>Farhan Tri Sultan</h2>
+        <p>Halo! Saya Farhan, pelajar berusia 16 tahun yang sedang belajar web development. Saya suka membuat tampilan web dan ingin menjadi fullstack developer.</p>
+        <img src="../Gambar/WhatsApp Image 2026-11-18 at 19.33.52 (2).jpeg">
+  </div>
+    <h3>Skill</h3>
+ <ul class="skill-list">
+    <li><i class="fa-brands fa-html5"></i> HTML</li>
+    <li><i class="fa-brands fa-css3-alt"></i> CSS</li>
+    <li><i class="fa-brands fa-js"></i> JavaScript</li>
+  </ul>
+<h3>Kontak</h3>
+<p class="kontak">
+    <a href="https://wa.me/6289665410201" target="_blank">WhatsApp</a>
+    <a href="https://instagram.com/hanntriii" target="_blank">Instagram</a>
+    <a href="mailto:farhantrisultan2@gmail.com">Email</a>
+</p>
+</body>
+</html>
